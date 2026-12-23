@@ -6,11 +6,9 @@ image: "/images/posts/cozumel_02/cozumel_hero.jpg"
 tags: [Scuba, Travel, Reports]
 ---
 
-# Dive Trip Report: Cozumel part 2
+Becca's birthday was coming up, and we went back to Cozumel for a few days of diving to celebrate with the friends we made there.
 
-We went back to Cozumel for a few days of diving
-
-# Video short of our dives
+## Video short of our dives
 
 Here's the video of highlights from the dive. I shot the video clips on a minimal GoPro setup this time. It was basically just the dive case with a bolt-snap and wrist strap attached.
 
