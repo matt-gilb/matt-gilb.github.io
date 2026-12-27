@@ -1,10 +1,10 @@
 # mattgilbert.co
 
-Source for my personal blog at [mattgilbert.co](https://mattgilbert.co). Built with Astro 6, deployed to GitHub Pages via GitHub Actions.
+Source for my personal blog at [mattgilbert.co](https://mattgilbert.co). Built with Astro 7, deployed to GitHub Pages via GitHub Actions.
 
 ## Stack
 
-- **Astro 6** — static site generator using the Content Layer API
+- **Astro 7** — static site generator using the Content Layer API
 - **Pagefind** — post-build static search index
 - **Shiki** — dual-theme syntax highlighting (Atom One Dark / GitHub Light)
 - **Mailchimp** — newsletter signup in footer
@@ -13,7 +13,7 @@ Source for my personal blog at [mattgilbert.co](https://mattgilbert.co). Built w
 
 ## Local development
 
-Requires **Node ≥ 22.12.0** (Astro 6's minimum). The exact version used locally and in CI is pinned in `.node-version` (`24.15.0`). If you use [fnm](https://github.com/Schniz/fnm) or [nvm](https://github.com/nvm-sh/nvm) with their auto-switch hooks enabled, the right version will be selected on `cd`.
+Requires **Node ≥ 22.23.4** (Astro 7's minimum). The exact version used locally and in CI is pinned in `.node-version` (`24.15.0`). If you use [fnm](https://github.com/Schniz/fnm) or [nvm](https://github.com/nvm-sh/nvm) with their auto-switch hooks enabled, the right version will be selected on `cd`.
 
 ```sh
 npm install
