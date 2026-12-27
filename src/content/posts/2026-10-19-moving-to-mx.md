@@ -4,6 +4,7 @@ description: The trials and tribulations of moving to Mexico from the U.S.
 date: 2026-10-19
 image: "/images/posts/default_img.jpg"
 tags: [Lifestyle, Travel, Events]
+draft: true
 ---
 
 # We relocated to Mexico!
